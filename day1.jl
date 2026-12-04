@@ -1,8 +1,8 @@
 using Test
 
 #--- Puzzle Input
-test_input  = read("input/day1_test.txt", String)
-input       = read("input/day1.txt",      String)
+test_input = read("input/day1_test.txt", String)
+input      = read("input/day1.txt",      String)
 
 
 #--- Puzzle Solutions
